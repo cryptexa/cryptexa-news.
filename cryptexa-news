@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cryptexa News - Cryptocurrency Updates</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="assets/logo.svg" alt="Cryptexa Logo" class="logo" />
+            <h1>Cryptexa News</h1>
+            <p>Your #1 Source for Cryptocurrency News & Updates</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="assets/hero-placeholder.png" alt="Crypto Market" />
+            <h2>Stay Ahead in the Crypto World</h2>
+            <p>Breaking news, price updates, and market trends — all in one place.</p>
+        </section>
+
+        <section class="news">
+            <article>
+                <h3>Bitcoin Hits New Highs</h3>
+                <p>Bitcoin surged past $70,000 today amid growing investor confidence...</p>
+            </article>
+            <article>
+                <h3>Ethereum 2.0 Launch Update</h3>
+                <p>The Ethereum upgrade continues with new staking features set to roll out...</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    background-color: #121212;
+    padding: 20px 0;
+    border-bottom: 2px solid #ffb400;
+}
+
+.logo {
+    width: 60px;
+}
+
+h1 {
+    margin: 10px 0 0;
+}
+
+.hero {
+    padding: 20px;
+}
+
+.hero img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.news {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.news article {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+footer {
+    background: #121212;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 2px solid #ffb400;
+}/cryptexa-news
+  ├── index.html
+  ├── styles.css
+  ├── favicon.ico
+  └── assets/
+       ├── logo.svg
+       └── hero-placeholder.png
+
+
+        <p>© 2015 - 2025 Cryptexa News. All rights reserved.</p>
+    </footer>
+</body>
+</html>
